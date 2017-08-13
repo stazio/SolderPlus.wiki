@@ -48,7 +48,7 @@ You need to have an installation of the mentioned databases. And you need to set
 
 **Database Prefix** If you are running multiple installations out of one database, use this to differentiate between installations. **Make sure** that this is different from any other installation (or table) in that database.
 
-### Installation - Stage 2 of 5
+# Installation - Stage 2 of 5
 This stage is information about paths and the location of the application and mod folder.
 
 **Application URL** This is the URL for the application itself. The root URL. Usually you can leave it what it is.
@@ -57,7 +57,7 @@ This stage is information about paths and the location of the application and mo
 
 **Mirror Location** This is the URL equivalent of the above field. **NOTE:** This will automatically append **/mods/** to it.
 
-### Installation - Stage 3 of 5
+# Installation - Stage 3 of 5
 This is the user creation page. This is what the admin account info will be (and your login).
 
 **Email Address** This is the username field you will use to login to SolderPlus. This does not have to be an email address but is recommended for a possible future use.
@@ -66,7 +66,7 @@ This is the user creation page. This is what the admin account info will be (and
 
 **Password Confirmation** Type in the same password you used in the previous field. This is to confirm the password you wanted to use.
 
-### Installation - Stage 4 of 5
+# Installation - Stage 4 of 5
 This is the first of two steps in order to hook your SolderPlus installation with the Technic Platform.
 
 1. Login to the Technic Platform [here](https://www.technicpack.net/login).
@@ -75,7 +75,7 @@ This is the first of two steps in order to hook your SolderPlus installation wit
 4. From the following page, towards the bottom, copy the long string of letters and numbers in the `API Key` field. Paste this value in the first field in your Solder installer.
 5. In the second field, type in a name for this key. We recommend using your username in the Technic Platform. This field has no purpose other than for your convenience.
 
-### Installation - Stage 5 of 5
+# Installation - Stage 5 of 5
 This is the second of the two stages.
 
 Copy the URL provided to you from the installer, and paste that in the Technic Platform and press `Link Solder`. DO NOT press the `Remove Solder Link` button.
