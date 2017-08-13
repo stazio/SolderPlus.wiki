@@ -1,1 +1,1 @@
-Welcome to the SolderPlus wiki!
+To get started visit the [Getting Started](https://github.com/stazio/SolderPlus/wiki/Getting-Started) guide.
